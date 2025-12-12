@@ -1,0 +1,71 @@
+header {
+    padding: 30px 0;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+header a{
+    color: black;
+    text-decoration: none;
+    font-weight: 900;
+    transition: 1s;
+    font-size: 23px;
+    margin-left: 15px;    
+}
+
+header a:hover{
+text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.195);
+}
+header a{
+    text-transform: center 5px 5px 5px;
+}
+
+.container {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: auto;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+main .cards div  {
+    border: 2px solid black;
+    width: 20%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+main .cards div img {
+    width: 200px;
+    height: 150px;
+}
+
+.card:hover{
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.838);
+
+}
+
+.card {
+    padding: 0 15px;
+    border-radius: 8px;
+    transition: 0.5s;
+}
+.card a{ 
+    color: black;
+    font-weight: 900;
+    font-size: 18px;
+}
+.card p{
+    font-size: 18px;
+    font-weight: 900;
+    text-align: center;
+}
+
